@@ -1,0 +1,14 @@
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\bin\Debug\net10.0\sistema-celulares.exe
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\bin\Debug\net10.0\sistema-celulares.deps.json
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\bin\Debug\net10.0\sistema-celulares.runtimeconfig.json
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\bin\Debug\net10.0\sistema-celulares.dll
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\bin\Debug\net10.0\sistema-celulares.pdb
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\sistema-celulares.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\sistema-celulares.AssemblyInfoInputs.cache
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\sistema-celulares.AssemblyInfo.cs
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\sistema-celulares.csproj.CoreCompileInputs.cache
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\sistema-celulares.dll
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\refint\sistema-celulares.dll
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\sistema-celulares.pdb
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\sistema-celulares.genruntimeconfig.cache
+C:\Users\gpped\OneDrive\Desktop\sistema-celulares\obj\Debug\net10.0\ref\sistema-celulares.dll
